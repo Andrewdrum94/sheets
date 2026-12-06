@@ -32,7 +32,7 @@
             <bd cymr>8 \> sn <bd cymr> sn <bd cymr> sn <bd cymr> sn | <bd cymr>8 sn <bd cymr> sn <bd cymr> sn <bd cymr> sn \! |
             \repeat percent 4 {<bd hh>8 \p sn <bd hh> sn <bd hh> sn <bd hh> sn} |
             \repeat percent 4 {<bd hh>8 \< sn <bd hh> sn <bd hh> sn <bd hh> sn} |
-            \repeat percent 3 {<bd cymr>8 \f sn <bd cymr> sn <bd cymr> sn <bd cymr> sn} | <bd hh>4 r2. |
+            \repeat percent 2 {<bd cymr>8 \f sn <bd cymr> sn <bd cymr> sn <bd cymr> sn} |sn4. sn8 sn4. sn8 | <bd hh>4 r2. |
             \repeat percent 4 {<bd cymr>8 \> sn <bd cymr> sn <bd cymr> sn <bd cymr> sn} |
             \repeat percent 7 {<bd hh>8 \p sn <bd hh> sn <bd hh> sn <bd hh> sn} | 
             <bd hh>16 hh hh hh <bd hho>8 sn16 sn <bd cymc>4 r4 \bar "|."
