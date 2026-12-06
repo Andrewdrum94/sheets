@@ -42,7 +42,7 @@
                 \volta 1 {<bd hh>8 sn <bd hh> sn <bd hh> sn sn sn}
                 \volta 2 {<bd sn cymr>4 r4 <bd sn cymr>4 r4}
             }
-            <bd sn cymr>8 sn16 sn sn sn sn sn <bd cymc>4 r4 \bar "|."
+            sn2:32 \fermata <bd cymc>4 r4 \bar "|."
 
         }
     }
